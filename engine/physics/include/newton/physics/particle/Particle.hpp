@@ -1,5 +1,5 @@
-#ifndef NEWTON_PHYSICS_PARTICLE_HPP
-#define NEWTON_PHYSICS_PARTICLE_HPP
+#ifndef NEWTON_PHYSICS_PARTICLE_PARTICLE_HPP
+#define NEWTON_PHYSICS_PARTICLE_PARTICLE_HPP
 
 #include "newton/math/Vec3.hpp"
 
@@ -57,4 +57,4 @@ namespace newton::physics
 
 } // namespace newton::physics
 
-#endif // NEWTON_PHYSICS_PARTICLE_HPP
+#endif // NEWTON_PHYSICS_PARTICLE_PARTICLE_HPP

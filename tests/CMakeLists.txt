@@ -2,7 +2,7 @@ include(GoogleTest)
 
 add_executable(newton_tests
     math/Vec3Test.cpp
-    physics/ParticleTest.cpp
+    physics/particle/ParticleTest.cpp
 )
 
 set_project_warnings(newton_tests)

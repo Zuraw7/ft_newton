@@ -7,7 +7,7 @@
 #include <gtest/gtest.h>
 
 #include "newton/math/Vec3.hpp"
-#include "newton/physics/Particle.hpp"
+#include "newton/physics/particle/Particle.hpp"
 
 namespace newton::physics
 {

@@ -1,4 +1,4 @@
-#include "newton/physics/Particle.hpp"
+#include "newton/physics/particle/Particle.hpp"
 
 #include <cassert>
 #include <cmath>
