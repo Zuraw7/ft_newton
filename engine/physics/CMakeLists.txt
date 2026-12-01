@@ -1,5 +1,6 @@
 add_library(newton_physics STATIC
     src/particle/Particle.cpp
+    src/particle/ParticleForceRegistry.cpp
 )
 
 set_project_warnings(newton_physics)
