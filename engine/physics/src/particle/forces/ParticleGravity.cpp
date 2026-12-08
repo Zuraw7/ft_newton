@@ -1,4 +1,4 @@
-#include "newton/physics/particle/ParticleGravity.hpp"
+#include "newton/physics/particle/forces/ParticleGravity.hpp"
 
 #include "newton/math/Vec3.hpp"
 #include "newton/physics/particle/Particle.hpp"

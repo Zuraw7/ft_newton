@@ -1,5 +1,5 @@
-#ifndef NEWTON_PHYSICS_PARTICLE_PARTICLEDRAG_HPP
-#define NEWTON_PHYSICS_PARTICLE_PARTICLEDRAG_HPP
+#ifndef NEWTON_PHYSICS_PARTICLE_FORCES_PARTICLEDRAG_HPP
+#define NEWTON_PHYSICS_PARTICLE_FORCES_PARTICLEDRAG_HPP
 
 #include "newton/physics/particle/Particle.hpp"
 #include "newton/physics/particle/ParticleForceGenerator.hpp"
@@ -25,4 +25,4 @@ namespace newton::physics
 
 } // namespace newton::physics
 
-#endif // NEWTON_PHYSICS_PARTICLE_PARTICLEDRAG_HPP
+#endif // NEWTON_PHYSICS_PARTICLE_FORCES_PARTICLEDRAG_HPP

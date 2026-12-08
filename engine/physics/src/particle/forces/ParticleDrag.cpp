@@ -1,4 +1,4 @@
-#include "newton/physics/particle/ParticleDrag.hpp"
+#include "newton/physics/particle/forces/ParticleDrag.hpp"
 
 #include <cassert>
 

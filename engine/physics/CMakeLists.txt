@@ -1,7 +1,7 @@
 add_library(newton_physics STATIC
+    src/particle/forces/ParticleDrag.cpp
+    src/particle/forces/ParticleGravity.cpp
     src/particle/Particle.cpp
-    src/particle/ParticleDrag.cpp
-    src/particle/ParticleGravity.cpp
     src/particle/ParticleForceRegistry.cpp
 )
 
