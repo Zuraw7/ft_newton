@@ -21,7 +21,7 @@ namespace newton::physics
 	/**
 	 * @brief Adds -v̂ * (k1 * |v| + k2 * |v|^2), adds nothing to a resting particle.
 	 */
-	void ParticleDrag::updateForce(Particle &particle, float /*dt*/)
+	void ParticleDrag::updateForce(Particle &particle, float /* dt */)
 	{
 		const math::Vec3 &velocity = particle.velocity();
 

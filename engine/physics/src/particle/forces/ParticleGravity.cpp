@@ -17,7 +17,7 @@ namespace newton::physics
 	 *
 	 * Skips particles with infinite mass.
 	 */
-	void ParticleGravity::updateForce(Particle &particle, float /*dt*/)
+	void ParticleGravity::updateForce(Particle &particle, float /* dt */)
 	{
 		if (!particle.hasFiniteMass())
 			return;
