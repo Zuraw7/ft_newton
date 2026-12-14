@@ -8,11 +8,13 @@
 namespace newton::physics
 {
 	/**
-	 * @brief Damped spring pulling the registered particle to a point, stable even when stiff.
+	 * @brief Damped spring pulling the registered particle to a point, stable at higher stiffness than ParticleSpring.
 	 *
 	 * Instead of integrating the spring force, it solves the damped oscillator exactly over one
-	 * step, so a large springConst does not explode the way ParticleSpring can. Rest length is
-	 * zero: the particle is pulled to the anchor itself.
+	 * step. Rest length is zero: the particle is pulled to the anchor itself.
+	 *
+	 * Keep sqrt(springConst) * dt below pi, above that a weakly damped spring can still explode.
+	 * At dt = 1/120 s this means springConst up to about 142 000.
 	 *
 	 * The solution assumes this is the only spring acting on the particle.
 	 * Other forces are not part of the solution, e.g. gravity makes the

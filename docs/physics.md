@@ -3,14 +3,13 @@
 [fiedler-timestep]: https://gafferongames.com/post/fix_your_timestep/
 [fiedler-integration]: https://gafferongames.com/post/integration_basics/
 [wiki-semi-implicit-euler]: https://en.wikipedia.org/wiki/Semi-implicit_Euler_method
-[cyclone]: https://github.com/idmillington/cyclone-physics
 [wiki-force]: https://en.wikipedia.org/wiki/Force
 [wiki-impulse]: https://en.wikipedia.org/wiki/Impulse_(physics)
 
 [TOC]
 
 How the simulation works and why these methods were chosen. The engine is written from scratch on top of
-`newton_math` and follows Millington's book, with the differences listed [below](#physics-millington).
+`newton_math` and follows Millington's book.
 So far it covers particles and the forces acting on them.
 
 All values are in SI units: meters, seconds, kilograms, newtons.
