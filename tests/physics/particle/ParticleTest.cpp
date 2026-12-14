@@ -1,23 +1,20 @@
 #include <cmath>
-#include <iomanip>
 #include <limits>
-#include <sstream>
-#include <string>
 
 #include <gtest/gtest.h>
 
+#include "helpers/ParticleHelpers.hpp"
+#include "helpers/Vec3Assertions.hpp"
 #include "newton/math/Vec3.hpp"
-#include "newton/physics/Particle.hpp"
+#include "newton/physics/particle/Particle.hpp"
 
 namespace newton::physics
 {
 	namespace
 	{
 		using math::Vec3;
-
-		std::string toString(const Vec3 &vec);
-		testing::AssertionResult vec3Near(const Vec3 &actual, const Vec3 &expected, float eps = 1e-5f);
-		Particle undampedParticle();
+		using test::undampedParticle;
+		using test::vec3Near;
 
 		const Vec3 GRAVITY(0.0f, -10.0f, 0.0f); // Round value, so expected results are easy to compute
 
@@ -364,38 +361,6 @@ namespace newton::physics
 			Particle p;
 
 			EXPECT_DEBUG_DEATH(p.integrate(0.0f), "dt > 0");
-		}
-
-	} // unnamed namespace
-
-	namespace
-	{
-		std::string toString(const Vec3 &vec)
-		{
-			std::ostringstream oss;
-			oss << std::setprecision(9);
-			oss << "(" << vec.x << ", " << vec.y << ", " << vec.z << ")";
-			return oss.str();
-		}
-
-		testing::AssertionResult vec3Near(const Vec3 &actual, const Vec3 &expected, float eps)
-		{
-			if (std::abs(actual.x - expected.x) <= eps && std::abs(actual.y - expected.y) <= eps &&
-			    std::abs(actual.z - expected.z) <= eps) {
-				return testing::AssertionSuccess();
-			}
-			return testing::AssertionFailure()
-			       << "Expected " << toString(expected) << "\nGot " << toString(actual) << "\n(eps " << eps << ")";
-		}
-
-		/**
-		 * Damping of 1 keeps the expected results exact, the default value would change every velocity.
-		 */
-		Particle undampedParticle()
-		{
-			Particle p;
-			p.setDamping(1.0f);
-			return p;
 		}
 
 	} // unnamed namespace

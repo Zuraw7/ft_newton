@@ -1,19 +1,17 @@
 #include <cmath>
-#include <iomanip>
-#include <sstream>
-#include <string>
 
 #include <gtest/gtest.h>
 
+#include "helpers/Vec3Assertions.hpp"
 #include "newton/math/Vec3.hpp"
 
 namespace newton::math
 {
 	namespace
 	{
-		std::string toString(const Vec3 &vec);
-		testing::AssertionResult vec3Eq(const Vec3 &actual, const Vec3 &expected);
-		testing::AssertionResult vec3Near(const Vec3 &actual, const Vec3 &expected, float eps = 1e-5f);
+		using test::toString;
+		using test::vec3Eq;
+		using test::vec3Near;
 
 		const Vec3 X(1.0f, 0.0f, 0.0f);
 		const Vec3 Y(0.0f, 1.0f, 0.0f);
@@ -441,36 +439,6 @@ namespace newton::math
 			const Vec3 a(1.0f, 2.0f, 3.0f);
 
 			EXPECT_TRUE(vec3Eq(cwiseProduct(a, {1.0f, 1.0f, 1.0f}), a));
-		}
-
-	} // unnamed namespace
-
-	namespace
-	{
-		std::string toString(const Vec3 &vec)
-		{
-			std::ostringstream oss;
-			oss << std::setprecision(9);
-			oss << "(" << vec.x << ", " << vec.y << ", " << vec.z << ")";
-			return oss.str();
-		}
-
-		testing::AssertionResult vec3Eq(const Vec3 &actual, const Vec3 &expected)
-		{
-			if (actual.x == expected.x && actual.y == expected.y && actual.z == expected.z) {
-				return testing::AssertionSuccess();
-			}
-			return testing::AssertionFailure() << "Expected " << toString(expected) << "\nGot " << toString(actual);
-		}
-
-		testing::AssertionResult vec3Near(const Vec3 &actual, const Vec3 &expected, float eps)
-		{
-			if (std::abs(actual.x - expected.x) <= eps && std::abs(actual.y - expected.y) <= eps &&
-			    std::abs(actual.z - expected.z) <= eps) {
-				return testing::AssertionSuccess();
-			}
-			return testing::AssertionFailure()
-			       << "Expected " << toString(expected) << "\nGot " << toString(actual) << "\n(eps " << eps << ")";
 		}
 
 	} // unnamed namespace
