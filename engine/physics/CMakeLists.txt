@@ -4,10 +4,10 @@ add_library(newton_physics STATIC
     src/particle/forces/ParticleBuoyancy.cpp
     src/particle/forces/ParticleDrag.cpp
     src/particle/forces/ParticleFakeSpring.cpp
+    src/particle/forces/ParticleForceRegistry.cpp
     src/particle/forces/ParticleGravity.cpp
     src/particle/forces/ParticleSpring.cpp
     src/particle/Particle.cpp
-    src/particle/ParticleForceRegistry.cpp
 )
 
 set_project_warnings(newton_physics)

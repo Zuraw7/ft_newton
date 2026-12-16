@@ -1,4 +1,4 @@
-#include "newton/physics/particle/ParticleForceRegistry.hpp"
+#include "newton/physics/particle/forces/ParticleForceRegistry.hpp"
 
 #include <algorithm>
 #include <cassert>

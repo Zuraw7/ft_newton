@@ -2,7 +2,7 @@
 #define NEWTON_PHYSICS_PARTICLE_FORCES_PARTICLEBUOYANCY_HPP
 
 #include "newton/physics/particle/Particle.hpp"
-#include "newton/physics/particle/ParticleForceGenerator.hpp"
+#include "newton/physics/particle/forces/ParticleForceGenerator.hpp"
 
 namespace newton::physics
 {

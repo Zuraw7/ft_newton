@@ -9,7 +9,7 @@ add_executable(newton_tests
     physics/particle/forces/ParticleFakeSpringTest.cpp
     physics/particle/forces/ParticleGravityTest.cpp
     physics/particle/forces/ParticleSpringTest.cpp
-    physics/particle/ParticleForceRegistryTest.cpp
+    physics/particle/forces/ParticleForceRegistryTest.cpp
     physics/particle/ParticleTest.cpp
 )
 

@@ -4,7 +4,7 @@
 #include <vector>
 
 #include "newton/physics/particle/Particle.hpp"
-#include "newton/physics/particle/ParticleForceGenerator.hpp"
+#include "newton/physics/particle/forces/ParticleForceGenerator.hpp"
 
 namespace newton::physics
 {
